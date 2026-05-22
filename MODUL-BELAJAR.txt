@@ -1,0 +1,43 @@
+STOKKU LEARNING EDITION
+
+Perubahan:
+1. Frontend dibuat lebih sederhana
+2. HTML + CSS + JS disatukan
+3. Struktur mudah dipahami pemula
+4. Semua CRUD dibuat linear
+5. Ditambahkan:
+   - Master Barang
+   - Master Supplier
+   - Master Customer
+
+Frontend:
+- master-barang.html
+- master-supplier.html
+- master-customer.html
+
+Backend:
+Tetap menggunakan struktur standar Go:
+- routes
+- controllers
+- models
+- config
+
+File penting:
+- backend/models/customer.go     = bentuk data customer
+- backend/models/supplier.go     = bentuk data supplier
+- backend/controllers/customer_controller.go = CRUD customer
+- backend/controllers/supplier_controller.go = CRUD supplier
+- backend/routes/routes.go       = daftar alamat API
+- backend/config/db.go           = koneksi dan pembuatan tabel MySQL
+
+Alur aplikasi:
+
+Frontend
+ -> API Request
+ -> Routes
+ -> Controller
+ -> Model
+ -> Database
+
+Tujuan:
+Agar pemula mudah memahami alur CRUD modern.

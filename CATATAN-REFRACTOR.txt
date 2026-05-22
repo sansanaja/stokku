@@ -1,0 +1,2 @@
+Backend tetap menggunakan struktur standar Go (config, controllers, models, routes).
+Yang disederhanakan hanya frontend agar lebih mudah dipahami pemula.
